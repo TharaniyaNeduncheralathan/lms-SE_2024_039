@@ -1,14 +1,16 @@
 package lms.model;
 
-public class Member {
-   private  String memberId;
-   private String name;
-   private int borrowedCount;
-   public Member(String memberId,String name){
-       setMemberId(memberId);
-       setName(name);
-       setBorrowedCount(0);
-   }
+public abstract class Member {
+
+    private String memberId;
+    private String name;
+    private int borrowedCount;
+
+    public Member(String memberId, String name) {
+        setMemberId(memberId);
+        setName(name);
+        setBorrowedCount(0);
+    }
     public String getMemberId() {
         return memberId;
     }
@@ -21,10 +23,13 @@ public class Member {
         return borrowedCount;
     }
 
+    public abstract int getMaxBorrowLimit();
+
     public void setMemberId(String memberId) {
         if (memberId == null || memberId.isBlank()) {
             throw new IllegalArgumentException("Member ID cannot be blank");
         }
+
         this.memberId = memberId;
     }
 
@@ -32,6 +37,7 @@ public class Member {
         if (name == null || name.isBlank()) {
             throw new IllegalArgumentException("Name cannot be blank");
         }
+
         this.name = name;
     }
 
@@ -39,19 +45,22 @@ public class Member {
         if (borrowedCount < 0) {
             throw new IllegalArgumentException("Borrowed count cannot be negative");
         }
+
         this.borrowedCount = borrowedCount;
     }
 
-
     public void incrementBorrowedCount() {
-        setBorrowedCount(this.borrowedCount + 1);
+        setBorrowedCount(borrowedCount + 1);
+    }
+
+    public void decrementBorrowedCount() {
+        if (borrowedCount > 0) {
+            setBorrowedCount(borrowedCount - 1);
+        }
     }
 
     @Override
     public String toString() {
-        return "Member{id='" + memberId +
-                "', name='" + name +
-                "', borrowedCount=" + borrowedCount + "}";
+        return getClass().getSimpleName() + "{id='" + memberId + "', name='" + name + "', borrowedCount=" + borrowedCount + ", limit=" + getMaxBorrowLimit() + "}";
     }
 }
-
