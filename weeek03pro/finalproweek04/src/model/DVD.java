@@ -1,4 +1,4 @@
-package lms.model;
+package model;
 
 public class DVD extends LibraryItem {
 
