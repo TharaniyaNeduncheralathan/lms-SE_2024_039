@@ -1,5 +1,5 @@
 package model;
-
+//DVD class//
 public class DVD extends LibraryItem {
 
     private int durationMinutes;
