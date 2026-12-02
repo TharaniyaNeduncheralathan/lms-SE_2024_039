@@ -1,5 +1,5 @@
 package model;
-
+//library item class//
 public abstract class LibraryItem implements Loanable {
 
     private String id;

@@ -1,6 +1,6 @@
 package model;
-
-public interface Loanable {
+//interface//
+public   interface Loanable {
     void loan(Member member);
     void returnItem();
 }

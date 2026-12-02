@@ -1,5 +1,5 @@
 package model;
-
+//book class//
 public class Book extends LibraryItem implements Reservable {
 
     private String author;

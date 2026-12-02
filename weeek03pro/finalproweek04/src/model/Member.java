@@ -1,5 +1,5 @@
 package model;
-
+//member class//
 public class Member implements Comparable<Member> {
 
     private String memberId;

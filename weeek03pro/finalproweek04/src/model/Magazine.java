@@ -1,5 +1,5 @@
 package model;
-
+//magazine class//
 public class Magazine extends LibraryItem {
 
     private int issueNumber;
