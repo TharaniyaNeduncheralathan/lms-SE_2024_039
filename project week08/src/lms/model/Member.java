@@ -1,5 +1,4 @@
 package lms.model;
-
 public abstract class Member implements Comparable<Member> {
     protected String memberId;
     protected String name;

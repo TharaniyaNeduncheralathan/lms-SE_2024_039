@@ -1,5 +1,4 @@
 package lms.model;
-
 public class Book extends LibraryItem {
     private String author;
     private Member reservedBy;

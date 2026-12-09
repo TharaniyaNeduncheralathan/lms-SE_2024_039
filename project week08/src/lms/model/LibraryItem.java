@@ -1,6 +1,5 @@
 package lms.model;
 public abstract class LibraryItem {
-
     protected String id;
     protected String title;
     protected boolean isBorrowed;

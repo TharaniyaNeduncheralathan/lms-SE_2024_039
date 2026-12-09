@@ -8,7 +8,6 @@ public class Main {
     public static void main(String[] args) {
 
         Library library = new Library();
-
         library.addItem(new Book("B001", "Clean Code", "Robert C. Martin"));
         library.addItem(new Book("B002", "Refactoring", "Martin Fowler"));
         library.addItem(new DVD("D001", "Introduction to Algorithms", 120));
