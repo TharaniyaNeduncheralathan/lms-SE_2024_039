@@ -1,6 +1,6 @@
 package services;
 
-import model.*;
+import lms.model.*;
 import java.util.ArrayList;
 import java.util.List;
 
