@@ -1,6 +1,6 @@
 package lms;
 
-import model.*;
+import lms.model.*;
 import services.Library;
 
 public class Main {
