@@ -8,7 +8,6 @@ public class Magazine extends LibraryItem {
         super(id, title);
         this.issue = issue;
     }
-
     public String getIssue() {
         return issue;
     }

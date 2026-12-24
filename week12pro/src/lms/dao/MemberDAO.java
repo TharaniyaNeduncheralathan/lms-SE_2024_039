@@ -40,7 +40,6 @@ public class MemberDAO {
         }
         return members;
     }
-
     public boolean exists(String id) throws SQLException {
         try (Connection c = Database.connect();
              PreparedStatement ps = c.prepareStatement(

@@ -16,7 +16,6 @@ public class OverdueChecker implements Runnable {
         this.intervalMillis = intervalMillis;
         this.callback = callback;
     }
-
     @Override
     public void run() {
         while (!Thread.currentThread().isInterrupted()) {

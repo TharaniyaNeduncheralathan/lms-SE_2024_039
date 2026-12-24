@@ -234,7 +234,6 @@ public class MainFrame extends JFrame {
                     "Error", JOptionPane.ERROR_MESSAGE);
         }
     }
-
     @FunctionalInterface
     private interface Action {
         void run() throws Exception;

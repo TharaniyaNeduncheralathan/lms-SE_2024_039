@@ -9,7 +9,6 @@ public class Item {
         this.type = type;
         this.detail = detail;
     }
-
     public String getId() { return id; }
     public String getTitle() { return title; }
     public String getType() { return type; }

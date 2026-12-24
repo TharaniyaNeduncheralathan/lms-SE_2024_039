@@ -68,7 +68,6 @@ public class LibraryController {
             throw new IllegalStateException("Overdue check failed", e);
         }
     }
-
     private void validate(String id, String name) {
         if (id == null || id.isBlank() ||
                 name == null || name.isBlank()) {

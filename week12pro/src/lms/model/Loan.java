@@ -12,7 +12,6 @@ public class Loan {
         this.borrowedAt = borrowedAt;
         this.returnedAt = returnedAt;
     }
-
     public int getId() { return id; }
     public String getItemId() { return itemId; }
     public String getMemberId() { return memberId; }

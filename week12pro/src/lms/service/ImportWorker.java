@@ -58,7 +58,6 @@ public class ImportWorker extends SwingWorker<Integer, Integer> {
     protected void process(List<Integer> values) {
         progress.setValue(values.get(values.size() - 1));
     }
-
     @Override
     protected void done() {
         button.setEnabled(true);

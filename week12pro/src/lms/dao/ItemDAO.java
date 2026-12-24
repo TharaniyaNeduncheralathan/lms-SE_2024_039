@@ -16,7 +16,6 @@ public class ItemDAO {
             }
         }
     }
-
     public void add(Item item) throws SQLException {
         String sql = "INSERT INTO items(id,title,type,detail) VALUES(?,?,?,?)";
 

@@ -11,7 +11,6 @@ public abstract class LibraryItem {
         this.title = title;
         this.borrowed = false;
     }
-
     public String getId() {
         return id;
     }

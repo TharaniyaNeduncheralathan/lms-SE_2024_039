@@ -3,7 +3,6 @@ package lms;
 import lms.dao.Database;
 import lms.gui.MainFrame;
 import javax.swing.*;
-
 public class GuiMain {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {

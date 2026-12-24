@@ -8,7 +8,6 @@ public class Book extends LibraryItem {
         super(id, title);
         this.author = author;
     }
-
     public String getAuthor() {
         return author;
     }

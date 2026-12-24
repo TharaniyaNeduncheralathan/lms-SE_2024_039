@@ -55,7 +55,6 @@ public class LoanDAO {
             WHERE returned_at IS NULL
             AND borrowed_at < ?
         """;
-
         String cutoff = LocalDate.now().minusDays(days).plusDays(1).toString();
 
         try (Connection c = Database.connect();

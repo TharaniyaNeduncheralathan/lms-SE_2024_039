@@ -8,7 +8,6 @@ public class DVD extends LibraryItem {
         super(id, title);
         this.minutes = minutes;
     }
-
     public int getMinutes() {
         return minutes;
     }

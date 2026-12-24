@@ -15,7 +15,6 @@ public class Library {
         }
         itemDAO.add(item);
     }
-
     public synchronized boolean addItemIfAbsent(Item item)
             throws SQLException {
         if (itemDAO.exists(item.getId())) return false;

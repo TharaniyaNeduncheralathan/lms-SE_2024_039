@@ -25,7 +25,6 @@ public class RaceDemo {
         for (int run = 1; run <= 5; run++) {
             unsafe = 0;
             safe = 0;
-
             runThreads(() -> {
                 for (int i = 0; i < TIMES; i++) unsafe++;
             });
